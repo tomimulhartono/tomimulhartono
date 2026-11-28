@@ -3,7 +3,7 @@
 <img src="./assets/banner.svg" alt="Tomi Mulhartono · Security Engineer" width="100%" />
 
 <a href="https://github.com/tomimulhartono">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=720&lines=%24+whoami+%E2%86%92+Security+Engineer+%C2%B7+Blue+Team+%C2%B7+SOC;Wazuh+SIEM+%C2%B7+Cloudflare+WAF+%C2%B7+CrowdStrike+EDR;SOAR+playbooks+in+n8n+%E2%86%92+MTTR+down+40%25;Detect.+Respond.+Write+it+up." alt="Typing intro" />
+  <img src="./assets/typing.svg" alt="Security Operations Engineer · Blue Team · SOC" width="720" />
 </a>
 
 <p>
@@ -18,7 +18,7 @@
 
 ```yaml
 name:      Tomi Mulhartono
-role:      Security Operations Engineer @ Ajaib (FinTech, remote)
+role:      Security Operations Engineer
 focus:     [threat-detection, incident-response, soar-automation, edge-security]
 stack:     { siem: Wazuh, edr: CrowdStrike Falcon, waf: Cloudflare, soar: n8n, iam: JumpCloud }
 education: B.Sc. Information Systems, Telkom University (GPA 3.69)
@@ -30,7 +30,7 @@ languages: [English (professional), Bahasa Indonesia (native)]
 ![MTTR](https://img.shields.io/badge/MTTR-%E2%86%93_40%25-22C55E?style=flat-square&labelColor=0D1117)
 ![Playbooks](https://img.shields.io/badge/SOAR_playbooks-10%2B-00E5FF?style=flat-square&labelColor=0D1117)
 ![Endpoints](https://img.shields.io/badge/endpoints_protected-600%2B-8B5CF6?style=flat-square&labelColor=0D1117)
-![Experience](https://img.shields.io/badge/FinTech_SecOps-2%2B_years-F59E0B?style=flat-square&labelColor=0D1117)
+![Experience](https://img.shields.io/badge/SecOps-2%2B_years-F59E0B?style=flat-square&labelColor=0D1117)
 
 </div>
 
@@ -128,4 +128,6 @@ languages: [English (professional), Bahasa Indonesia (native)]
 
 <div align="center">
 <sub><code>// detect · respond · document</code></sub>
+<br />
+<sub>© 2026 Tomi Mulhartono. All rights reserved. Content, artwork and code in this repository may not be copied or reused without permission. See <a href="./LICENSE">LICENSE</a>.</sub>
 </div>
