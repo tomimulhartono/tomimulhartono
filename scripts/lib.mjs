@@ -73,10 +73,20 @@ export function hash(str) {
   return (h >>> 0) / 4294967295;
 }
 
-export function windowChrome(w, h, title) {
+export const OWNER = 'Tomi Mulhartono';
+export const OWNER_URL = 'https://github.com/tomimulhartono';
+
+/** Copyright watermark: machine-readable metadata plus a small visible credit. */
+export function copyrightMetadata(year = new Date().getUTCFullYear()) {
   return `
+  <metadata>© ${year} ${esc(OWNER)} (${OWNER_URL}). All rights reserved. Not licensed for reuse.</metadata>`;
+}
+
+export function windowChrome(w, h, title) {
+  return `${copyrightMetadata()}
   <rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="12" fill="${C.bg}" stroke="${C.border}"/>
   <path d="M0.5 36 H${w - 0.5}" stroke="${C.border}"/>
   <circle cx="22" cy="18" r="5.5" fill="#FF5F57"/><circle cx="40" cy="18" r="5.5" fill="#FEBC2E"/><circle cx="58" cy="18" r="5.5" fill="#28C840"/>
-  <text x="${w / 2}" y="23" text-anchor="middle" class="mono" font-size="12" fill="${C.dim}">${esc(title)}</text>`;
+  <text x="${w / 2}" y="23" text-anchor="middle" class="mono" font-size="12" fill="${C.dim}">${esc(title)}</text>
+  <text x="${w - 16}" y="22" text-anchor="end" font-family="${FONT_MONO}" font-size="10" fill="${C.dim}" fill-opacity="0.75">© ${esc(OWNER)}</text>`;
 }

@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-labelledby="title desc">
   <title id="title">Tomi Mulhartono · Security Engineer</title>
   <desc id="desc">Terminal-style banner: system status operational, whoami prompt, name and role, next to a hexagonal shield blocking incoming packets.</desc>
+  <metadata>© 2026 Tomi Mulhartono (https://github.com/tomimulhartono). All rights reserved. Not licensed for reuse.</metadata>
   <defs>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M32 0H0V32" fill="none" stroke="#94A3B8" stroke-opacity="0.07" stroke-width="1"/>
@@ -141,4 +142,5 @@
   <g class="mono" font-size="11" letter-spacing="1.5" fill="#94A3B8" fill-opacity=".7">
     <text x="1010" y="372" text-anchor="middle">PERIMETER · 6 INBOUND · 6 BLOCKED</text>
   </g>
+  <text x="1256" y="388" text-anchor="end" class="mono" font-size="11" fill="#64748B" fill-opacity=".8">© Tomi Mulhartono</text>
 </svg>
