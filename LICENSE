@@ -1,8 +1,8 @@
 Copyright (c) 2026 Tomi Mulhartono. All rights reserved.
 
 This repository and everything in it (the README text, layout and design,
-the SVG artwork in assets/ and in the generated output, and the scripts in
-scripts/ and .github/) is proprietary.
+the SVG artwork in assets/ and on the output branch) is proprietary. The code
+that generates the SVGs is kept in a private repository and is not published.
 
 No license is granted. You may view this repository on GitHub as allowed by
 the GitHub Terms of Service. You may not copy, modify, redistribute, or reuse
